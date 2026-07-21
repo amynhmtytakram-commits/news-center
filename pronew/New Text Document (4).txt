@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>اخبار | News Center</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<div class="logo">
+📰 News Center
+</div>
+
+
+<nav>
+
+<a href="index.html">خانه</a>
+
+<a href="news.html">اخبار</a>
+
+<a href="survey.html">نظر سنجی</a>
+
+<a href="contact.html">ارتباط با ما</a>
+
+</nav>
+
+
+</header>
+
+
+
+
+
+<section class="news-banner">
+
+<h1>
+آخرین اخبار روز دنیا
+</h1>
+
+<p>
+جدیدترین اتفاقات سیاسی، اقتصادی، تکنولوژی و ورزشی
+</p>
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- اخبار جنگ -->
+
+<section class="category">
+
+
+<h2>
+🔥 اخبار جنگ
+</h2>
+
+
+<div class="slider-box">
+
+
+<button class="slider-arrow"
+onclick="moveSlider('war',1)">
+❮
+</button>
+
+
+
+
+<div class="slider" id="war">
+
+
+
+
+
+<a href="news/war1.html" class="news-link">
+
+
+<div class="news-card">
+
+
+<div class="card-image">
+
+
+<img src="https://picsum.photos/400/250">
+
+
+
+<button class="slider-btn left">
+❮
+</button>
+
+
+<button class="slider-btn right">
+❯
+</button>
+
+
+</div>
+
+
+
+<h3>
+تحولات جدید منطقه
+</h3>
+
+
+<p>
+آخرین اخبار جنگ و اتفاقات سیاسی
+</p>
+
+
+</div>
+
+
+</a>
+
+
+
+
+
+
+
+
+<a href="news/oil.html" class="news-link">
+
+
+<div class="news-card">
+
+
+<div class="card-image">
+
+
+<img src="https://picsum.photos/401/250">
+
+
+</div>
+
+
+<h3>
+قیمت نفت افزایش یافت
+</h3>
+
+
+<p>
+تنش‌های جهانی روی بازار انرژی تاثیر گذاشت
+</p>
+
+
+</div>
+
+
+</a>
+
+
+
+
+
+
+
+
+<a href="news/dollar.html" class="news-link">
+
+
+<div class="news-card">
+
+
+<div class="card-image">
+
+
+<img src="https://picsum.photos/402/250">
+
+
+</div>
+
+
+<h3>
+افزایش قیمت دلار
+</h3>
+
+
+<p>
+بازار ارز تحت تاثیر اخبار جهانی
+</p>
+
+
+</div>
+
+
+</a>
+
+
+
+
+
+
+
+
+<div class="news-card">
+
+
+<div class="card-image">
+
+
+<img src="https://picsum.photos/403/250">
+
+
+</div>
+
+
+<h3>
+تحلیل کارشناسان
+</h3>
+
+
+<p>
+بررسی آینده شرایط منطقه
+</p>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<button class="slider-arrow"
+onclick="moveSlider('war',-1)">
+❯
+</button>
+
+
+
+</div>
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- تکنولوژی -->
+
+
+<section class="category">
+
+
+<h2>
+💻 اخبار تکنولوژی
+</h2>
+
+
+
+<div class="slider-box">
+
+
+<button class="slider-arrow"
+onclick="moveSlider('tech',1)">
+❮
+</button>
+
+
+
+<div class="slider" id="tech">
+
+
+
+<div class="news-card">
+
+
+<div class="card-image">
+
+<img src="https://picsum.photos/404/250">
+
+</div>
+
+
+<h3>
+هوش مصنوعی جدید
+</h3>
+
+<p>
+فناوری آینده جهان
+</p>
+
+
+</div>
+
+
+
+
+<div class="news-card">
+
+
+<div class="card-image">
+
+<img src="https://picsum.photos/405/250">
+
+</div>
+
+
+<h3>
+نسل جدید کامپیوتر
+</h3>
+
+<p>
+قدرت پردازش بیشتر
+</p>
+
+
+</div>
+
+
+
+
+<div class="news-card">
+
+
+<div class="card-image">
+
+<img src="https://picsum.photos/406/250">
+
+</div>
+
+
+<h3>
+تکنولوژی موبایل
+</h3>
+
+<p>
+گوشی‌های جدید معرفی شدند
+</p>
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+<button class="slider-arrow"
+onclick="moveSlider('tech',-1)">
+❯
+</button>
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+
+
+<!-- ورزش -->
+
+
+<section class="category">
+
+
+<h2>
+⚽ اخبار ورزشی
+</h2>
+
+
+<div class="slider-box">
+
+
+<button class="slider-arrow"
+onclick="moveSlider('sport',1)">
+❮
+</button>
+
+
+
+<div class="slider" id="sport">
+
+
+<div class="news-card">
+
+<div class="card-image">
+
+<img src="https://picsum.photos/407/250">
+
+</div>
+
+
+<h3>
+مسابقات جهانی
+</h3>
+
+<p>
+شروع رقابت‌های بزرگ
+</p>
+
+</div>
+
+
+
+
+<div class="news-card">
+
+<div class="card-image">
+
+<img src="https://picsum.photos/408/250">
+
+</div>
+
+
+<h3>
+قهرمانی بزرگ
+</h3>
+
+<p>
+اتفاق مهم ورزشی
+</p>
+
+</div>
+
+
+
+
+<div class="news-card">
+
+<div class="card-image">
+
+<img src="https://picsum.photos/409/250">
+
+</div>
+
+
+<h3>
+ستاره‌های فوتبال
+</h3>
+
+<p>
+بازیکنان معروف جهان
+</p>
+
+</div>
+
+
+
+</div>
+
+
+
+
+<button class="slider-arrow"
+onclick="moveSlider('sport',-1)">
+❯
+</button>
+
+
+
+</div>
+
+
+
+</section>
+
+
+
+
+
+
+
+<footer>
+
+ساخته شده توسط توسعه Netlify
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+</body>
+
+</html>
